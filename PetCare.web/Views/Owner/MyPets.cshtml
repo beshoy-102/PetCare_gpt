@@ -1,0 +1,48 @@
+﻿@{
+    Layout = "_OwnerLayout";
+    ViewData["Title"] = "My Pets";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">YOUR COMPANIONS</span>
+        <h1>My Pets</h1>
+        <p>View and manage your registered pets.</p>
+    </div>
+</div>
+
+<div class="row g-4">
+
+    <div class="col-md-6 col-xl-4">
+        <div class="owner-pet-card">
+            <div class="pet-card-icon">🐶</div>
+            <h4>Max</h4>
+            <p>Golden Retriever</p>
+
+            <div class="pet-info-line"><strong>Age:</strong> 3 years</div>
+            <div class="pet-info-line"><strong>Gender:</strong> Male</div>
+
+            <a class="btn btn-primary w-100 mt-3"
+               asp-action="PetDetails">
+                View Pet Details
+            </a>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-xl-4">
+        <div class="owner-pet-card">
+            <div class="pet-card-icon">🐱</div>
+            <h4>Luna</h4>
+            <p>Persian Cat</p>
+
+            <div class="pet-info-line"><strong>Age:</strong> 2 years</div>
+            <div class="pet-info-line"><strong>Gender:</strong> Female</div>
+
+            <a class="btn btn-primary w-100 mt-3"
+               asp-action="PetDetails">
+                View Pet Details
+            </a>
+        </div>
+    </div>
+
+</div>

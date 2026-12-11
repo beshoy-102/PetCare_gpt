@@ -1,0 +1,102 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Research Publications Management";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Research Publications Management</h2>
+        <p class="text-muted">Review and manage research publications displayed on the website.</p>
+    </div>
+    <button class="btn btn-primary">+ Add Publication</button>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Total Publications</p>
+            <h2>32</h2>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Published</p>
+            <h2>25</h2>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Pending Review</p>
+            <h2>7</h2>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Add Research Publication</h5>
+    <div class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label">Publication Title</label>
+            <input class="form-control" placeholder="Enter publication title" />
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Author</label>
+            <input class="form-control" placeholder="Enter author name" />
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">Publication Date</label>
+            <input type="date" class="form-control" />
+        </div>
+        <div class="col-md-8">
+            <label class="form-label">Publication URL</label>
+            <input type="url" class="form-control" placeholder="https://..." />
+        </div>
+        <div class="col-12">
+            <label class="form-label">Description</label>
+            <textarea class="form-control" rows="3" placeholder="Brief description"></textarea>
+        </div>
+        <div class="col-12 text-end">
+            <button class="btn btn-primary">Save Publication</button>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Publication Records</h5>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Author</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Advances in Animal Health</td>
+                    <td>Dr. Sara Ahmed</td>
+                    <td>Nov 20, 2026</td>
+                    <td><span class="badge bg-success">Published</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                </tr>
+                <tr>
+                    <td>Modern Veterinary Care</td>
+                    <td>Dr. Omar Hassan</td>
+                    <td>Dec 05, 2026</td>
+                    <td><span class="badge bg-warning text-dark">Pending</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Review</button></td>
+                </tr>
+                <tr>
+                    <td>Pet Nutrition Research</td>
+                    <td>Dr. Ali Mostafa</td>
+                    <td>Dec 08, 2026</td>
+                    <td><span class="badge bg-warning text-dark">Pending</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Review</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

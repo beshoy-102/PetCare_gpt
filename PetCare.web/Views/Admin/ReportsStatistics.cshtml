@@ -1,0 +1,195 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Reports & Statistics";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Reports & Statistics</h2>
+        <p class="text-muted">Analyze clinic performance and system activity.</p>
+    </div>
+    <button type="button" class="btn btn-outline-primary">Export Report</button>
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Report Filters</h5>
+
+    <div class="row g-3">
+        <div class="col-md-4">
+            <label class="form-label">From Date</label>
+            <input type="date" class="form-control" />
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">To Date</label>
+            <input type="date" class="form-control" />
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Report Type</label>
+            <select class="form-select">
+                <option>Overall Performance</option>
+                <option>Appointments</option>
+                <option>Staff Performance</option>
+                <option>Inventory</option>
+                <option>Lost & Found</option>
+            </select>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Total Appointments</p>
+            <h2>1,250</h2>
+            <small class="text-success">Selected period</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Completed</p>
+            <h2>1,080</h2>
+            <small class="text-success">86.4% of appointments</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Registered Owners</p>
+            <h2>230</h2>
+            <small class="text-muted">Total owners</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Active Staff</p>
+            <h2>17</h2>
+            <small class="text-muted">Current staff members</small>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+
+    <div class="col-lg-6">
+        <div class="owner-panel h-100">
+            <h5 class="mb-3">Appointment Status Distribution</h5>
+
+            <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1">
+                    <span>Completed</span>
+                    <strong>86.4%</strong>
+                </div>
+                <div class="progress" style="height: 13px;">
+                    <div class="progress-bar bg-success" style="width: 86.4%"></div>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1">
+                    <span>Scheduled</span>
+                    <strong>8%</strong>
+                </div>
+                <div class="progress" style="height: 13px;">
+                    <div class="progress-bar bg-primary" style="width: 8%"></div>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1">
+                    <span>Cancelled</span>
+                    <strong>4%</strong>
+                </div>
+                <div class="progress" style="height: 13px;">
+                    <div class="progress-bar bg-danger" style="width: 4%"></div>
+                </div>
+            </div>
+
+            <div>
+                <div class="d-flex justify-content-between mb-1">
+                    <span>No Show</span>
+                    <strong>1.6%</strong>
+                </div>
+                <div class="progress" style="height: 13px;">
+                    <div class="progress-bar bg-warning" style="width: 1.6%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="owner-panel h-100">
+            <h5 class="mb-3">Clinic Overview</h5>
+
+            <div class="d-flex justify-content-between py-3 border-bottom">
+                <span class="text-muted">Total Staff</span>
+                <strong>18</strong>
+            </div>
+
+            <div class="d-flex justify-content-between py-3 border-bottom">
+                <span class="text-muted">Total Pets Registered</span>
+                <strong>310</strong>
+            </div>
+
+            <div class="d-flex justify-content-between py-3 border-bottom">
+                <span class="text-muted">Research Publications</span>
+                <strong>32</strong>
+            </div>
+
+            <div class="d-flex justify-content-between py-3 border-bottom">
+                <span class="text-muted">Lost & Found Reports</span>
+                <strong>45</strong>
+            </div>
+
+            <div class="d-flex justify-content-between py-3">
+                <span class="text-muted">Inventory Items</span>
+                <strong>86</strong>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Monthly Appointment Summary</h5>
+
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>Month</th>
+                    <th>Total Appointments</th>
+                    <th>Completed</th>
+                    <th>Cancelled</th>
+                    <th>Completion Rate</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>September</td>
+                    <td>320</td>
+                    <td>280</td>
+                    <td>25</td>
+                    <td><span class="badge bg-success">87.5%</span></td>
+                </tr>
+                <tr>
+                    <td>October</td>
+                    <td>410</td>
+                    <td>355</td>
+                    <td>35</td>
+                    <td><span class="badge bg-success">86.6%</span></td>
+                </tr>
+                <tr>
+                    <td>November</td>
+                    <td>520</td>
+                    <td>445</td>
+                    <td>48</td>
+                    <td><span class="badge bg-success">85.6%</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

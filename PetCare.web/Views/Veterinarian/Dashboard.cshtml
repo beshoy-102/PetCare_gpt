@@ -1,0 +1,116 @@
+﻿@{
+    Layout = "_VeterinarianLayout";
+    ViewData["Title"] = "Veterinarian Dashboard";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">VETERINARIAN PORTAL</span>
+        <h1>Dashboard</h1>
+        <p>Welcome back, Doctor. Here's your daily overview.</p>
+    </div>
+    <a class="btn btn-primary" asp-action="MyAppointments">
+        View Appointments
+    </a>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <span>📅</span>
+            <p>Today's Appointments</p>
+            <h2>8</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <span>🐾</span>
+            <p>Pets Treated</p>
+            <h2>124</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <span>📋</span>
+            <p>Medical Records</p>
+            <h2>12</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <span>💉</span>
+            <p>Vaccinations</p>
+            <h2>5</h2>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="owner-panel">
+            <h4 class="mb-3">Today's Appointments</h4>
+
+            <div class="table-responsive">
+                <table class="table align-middle">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Pet</th>
+                            <th>Service</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>09:00 AM</td>
+                            <td>Max</td>
+                            <td>Checkup</td>
+                            <td><span class="status-badge status-pending">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>10:00 AM</td>
+                            <td>Luna</td>
+                            <td>Vaccination</td>
+                            <td><span class="status-badge status-completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>11:30 AM</td>
+                            <td>Rocky</td>
+                            <td>Consultation</td>
+                            <td><span class="status-badge status-pending">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <a asp-action="MyAppointments">View All Appointments →</a>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="owner-panel">
+            <h4>Quick Actions</h4>
+
+            <a class="owner-shortcut mb-3" asp-action="PetMedicalProfile">
+                <span>🐾</span>
+                <strong>Find Pet Medical Profile</strong>
+                <small>Review a pet's health information.</small>
+            </a>
+
+            <a class="owner-shortcut mb-3" asp-action="MedicalRecordManagement">
+                <span>📋</span>
+                <strong>Manage Medical Records</strong>
+                <small>Review and document medical visits.</small>
+            </a>
+
+            <a class="owner-shortcut" asp-action="VaccinationManagement">
+                <span>💉</span>
+                <strong>Vaccination Management</strong>
+                <small>Review vaccination records.</small>
+            </a>
+        </div>
+    </div>
+</div>

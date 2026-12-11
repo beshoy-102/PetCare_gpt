@@ -1,0 +1,100 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - PetCare Admin</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+
+<body class="owner-body">
+
+    <div class="owner-topbar">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+                PetCare
+            </a>
+
+            <div class="d-flex align-items-center gap-3">
+                <span class="text-muted">Administrator Portal</span>
+
+                <a asp-controller="Home" asp-action="Index"
+                   class="btn btn-outline-secondary btn-sm">
+                    Public Website
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="owner-shell">
+
+        <aside class="owner-sidebar">
+
+            <div class="sidebar-heading">
+                <h5>Administration</h5>
+                <small>System Management</small>
+            </div>
+
+            <nav class="d-flex flex-column gap-2">
+
+                <a asp-controller="Admin" asp-action="Dashboard"
+                   class="owner-shortcut">Dashboard</a>
+
+                <a asp-controller="Admin" asp-action="UserManagement"
+                   class="owner-shortcut">User Management</a>
+
+                <a asp-controller="Admin" asp-action="StaffManagement"
+                   class="owner-shortcut">Staff Management</a>
+
+                <a asp-controller="Admin" asp-action="StaffSpecializations"
+                   class="owner-shortcut">Staff Specializations</a>
+
+                <a asp-controller="Admin" asp-action="StaffScheduleManagement"
+                   class="owner-shortcut">Staff Schedules</a>
+
+                <a asp-controller="Admin" asp-action="ClinicServicesWorkingHours"
+                   class="owner-shortcut">Services & Working Hours</a>
+
+                <a asp-controller="Admin" asp-action="AppointmentOversight"
+                   class="owner-shortcut">Appointment Oversight</a>
+
+                <a asp-controller="Admin" asp-action="InventoryOversight"
+                   class="owner-shortcut">Inventory Oversight</a>
+
+                <a asp-controller="Admin" asp-action="ResearchPublicationsManagement"
+                   class="owner-shortcut">Research Publications</a>
+
+                <a asp-controller="Admin" asp-action="LostFoundModeration"
+                   class="owner-shortcut">Lost & Found Moderation</a>
+
+                <a asp-controller="Admin" asp-action="PetMatchesManagement"
+                   class="owner-shortcut">Pet Matches</a>
+
+                <a asp-controller="Admin" asp-action="ReportsStatistics"
+                   class="owner-shortcut">Reports & Statistics</a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a asp-controller="Home" asp-action="Index"
+                   class="owner-shortcut">Back to Website</a>
+            </div>
+
+        </aside>
+
+        <main class="owner-main">
+            @RenderBody()
+        </main>
+
+    </div>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

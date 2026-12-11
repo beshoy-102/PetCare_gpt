@@ -1,0 +1,81 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Staff Specializations";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Staff Specializations</h2>
+        <p class="text-muted">Manage veterinarian specializations and assignments.</p>
+    </div>
+    <button type="button" class="btn btn-primary">+ Add Specialization</button>
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Assign Specialization</h5>
+    <div class="row g-3">
+        <div class="col-md-5">
+            <label class="form-label">Veterinarian</label>
+            <select class="form-select">
+                <option>Select Veterinarian</option>
+                <option>Dr. Sara Ahmed</option>
+                <option>Dr. Omar Hassan</option>
+                <option>Dr. Ali Mostafa</option>
+            </select>
+        </div>
+        <div class="col-md-5">
+            <label class="form-label">Specialization</label>
+            <select class="form-select">
+                <option>Select Specialization</option>
+                <option>General Veterinary Medicine</option>
+                <option>Surgery</option>
+                <option>Dermatology</option>
+                <option>Dental Care</option>
+                <option>Internal Medicine</option>
+            </select>
+        </div>
+        <div class="col-md-2 d-flex align-items-end">
+            <button class="btn btn-primary w-100">Assign</button>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Current Specializations</h5>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Assignment ID</th>
+                    <th>Veterinarian</th>
+                    <th>Specialization</th>
+                    <th>Department</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#SP101</td>
+                    <td>Dr. Sara Ahmed</td>
+                    <td>Surgery</td>
+                    <td>Veterinary Care</td>
+                    <td><button class="btn btn-sm btn-outline-danger">Remove</button></td>
+                </tr>
+                <tr>
+                    <td>#SP102</td>
+                    <td>Dr. Omar Hassan</td>
+                    <td>Dermatology</td>
+                    <td>Veterinary Care</td>
+                    <td><button class="btn btn-sm btn-outline-danger">Remove</button></td>
+                </tr>
+                <tr>
+                    <td>#SP103</td>
+                    <td>Dr. Ali Mostafa</td>
+                    <td>Internal Medicine</td>
+                    <td>Veterinary Care</td>
+                    <td><button class="btn btn-sm btn-outline-danger">Remove</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,114 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Appointment Oversight";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Appointment Oversight</h2>
+        <p class="text-muted">Monitor clinic appointments across all staff members.</p>
+    </div>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Total Appointments</p>
+            <h2>156</h2>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Scheduled</p>
+            <h2>42</h2>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Completed</p>
+            <h2>98</h2>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Cancelled</p>
+            <h2>16</h2>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Appointment Filters</h5>
+    <div class="row g-3">
+        <div class="col-md-3">
+            <input type="date" class="form-control" />
+        </div>
+        <div class="col-md-3">
+            <select class="form-select">
+                <option>All Veterinarians</option>
+                <option>Dr. Sara</option>
+                <option>Dr. Omar</option>
+            </select>
+        </div>
+        <div class="col-md-3">
+            <select class="form-select">
+                <option>All Statuses</option>
+                <option>Scheduled</option>
+                <option>Completed</option>
+                <option>Cancelled</option>
+                <option>No Show</option>
+            </select>
+        </div>
+        <div class="col-md-3">
+            <button class="btn btn-primary w-100">Apply Filters</button>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">All Appointments</h5>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Date & Time</th>
+                    <th>Owner</th>
+                    <th>Pet</th>
+                    <th>Veterinarian</th>
+                    <th>Service</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#1001</td>
+                    <td>Dec 11, 09:00 AM</td>
+                    <td>Ahmed Hassan</td>
+                    <td>Max</td>
+                    <td>Dr. Sara</td>
+                    <td>General Checkup</td>
+                    <td><span class="badge bg-success">Completed</span></td>
+                </tr>
+                <tr>
+                    <td>#1002</td>
+                    <td>Dec 11, 11:00 AM</td>
+                    <td>Mariam Ali</td>
+                    <td>Luna</td>
+                    <td>Dr. Omar</td>
+                    <td>Vaccination</td>
+                    <td><span class="badge bg-secondary">Scheduled</span></td>
+                </tr>
+                <tr>
+                    <td>#1003</td>
+                    <td>Dec 12, 01:00 PM</td>
+                    <td>Karim Adel</td>
+                    <td>Rocky</td>
+                    <td>Dr. Sara</td>
+                    <td>Follow-up</td>
+                    <td><span class="badge bg-danger">Cancelled</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

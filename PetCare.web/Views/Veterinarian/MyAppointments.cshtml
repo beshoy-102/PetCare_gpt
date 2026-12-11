@@ -1,0 +1,82 @@
+﻿@{
+    Layout = "_VeterinarianLayout";
+    ViewData["Title"] = "My Appointments";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">APPOINTMENT MANAGEMENT</span>
+        <h1>My Appointments</h1>
+        <p>Review your scheduled veterinary appointments.</p>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <div class="row g-3 mb-4">
+        <div class="col-md-4">
+            <label class="form-label">Appointment Date</label>
+            <input type="date" class="form-control" />
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Status</label>
+            <select class="form-select">
+                <option>All Statuses</option>
+                <option>Pending</option>
+                <option>Confirmed</option>
+                <option>Completed</option>
+                <option>Cancelled</option>
+            </select>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Search Pet</label>
+            <input type="text" class="form-control" placeholder="Enter pet name" />
+        </div>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Pet</th>
+                    <th>Owner</th>
+                    <th>Service</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>APT-101</td>
+                    <td>Max</td>
+                    <td>Sample Owner</td>
+                    <td>General Checkup</td>
+                    <td>20 Dec 2026</td>
+                    <td>09:00 AM</td>
+                    <td><span class="status-badge status-pending">Pending</span></td>
+                </tr>
+                <tr>
+                    <td>APT-102</td>
+                    <td>Luna</td>
+                    <td>Sample Owner 2</td>
+                    <td>Vaccination</td>
+                    <td>20 Dec 2026</td>
+                    <td>10:00 AM</td>
+                    <td><span class="status-badge status-completed">Completed</span></td>
+                </tr>
+                <tr>
+                    <td>APT-103</td>
+                    <td>Rocky</td>
+                    <td>Sample Owner 3</td>
+                    <td>Consultation</td>
+                    <td>21 Dec 2026</td>
+                    <td>11:30 AM</td>
+                    <td><span class="status-badge status-pending">Pending</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

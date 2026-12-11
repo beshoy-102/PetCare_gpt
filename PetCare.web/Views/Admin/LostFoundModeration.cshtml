@@ -1,0 +1,88 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Lost & Found Moderation";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Lost & Found Moderation</h2>
+        <p class="text-muted">Review lost and found pet reports before publication.</p>
+    </div>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Total Reports</p>
+            <h2>45</h2>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Pending Review</p>
+            <h2>6</h2>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Published</p>
+            <h2>39</h2>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Submitted Reports</h5>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Report ID</th>
+                    <th>Pet Name</th>
+                    <th>Report Type</th>
+                    <th>Owner / Reporter</th>
+                    <th>Location</th>
+                    <th>Submitted</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#LF101</td>
+                    <td>Max</td>
+                    <td><span class="badge bg-danger">Lost</span></td>
+                    <td>Ahmed Hassan</td>
+                    <td>Nasr City</td>
+                    <td>Dec 10, 2026</td>
+                    <td><span class="badge bg-warning text-dark">Pending</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Review</button></td>
+                </tr>
+                <tr>
+                    <td>#LF102</td>
+                    <td>Luna</td>
+                    <td><span class="badge bg-success">Found</span></td>
+                    <td>Mariam Ali</td>
+                    <td>Heliopolis</td>
+                    <td>Dec 09, 2026</td>
+                    <td><span class="badge bg-success">Published</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">View</button></td>
+                </tr>
+                <tr>
+                    <td>#LF103</td>
+                    <td>Rocky</td>
+                    <td><span class="badge bg-danger">Lost</span></td>
+                    <td>Karim Adel</td>
+                    <td>Maadi</td>
+                    <td>Dec 11, 2026</td>
+                    <td><span class="badge bg-warning text-dark">Pending</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Review</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="alert alert-info mt-3 mb-0">
+        Admins review submitted reports and decide whether they can be published.
+    </div>
+</div>

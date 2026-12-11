@@ -1,0 +1,106 @@
+﻿@{
+    Layout = "_OwnerLayout";
+    ViewData["Title"] = "Pet Details";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">PET PROFILE</span>
+        <h1>Max's Profile</h1>
+        <p>View your pet's information and health overview.</p>
+    </div>
+
+    <a class="btn btn-outline-primary" asp-action="MyPets">
+        Back to My Pets
+    </a>
+</div>
+
+<div class="owner-panel mb-4">
+    <div class="row align-items-center g-4">
+
+        <div class="col-md-3 text-center">
+            <div class="pet-profile-icon">🐶</div>
+            <h3>Max</h3>
+            <span class="text-muted">Golden Retriever</span>
+        </div>
+
+        <div class="col-md-9">
+            <div class="row g-3">
+
+                <div class="col-sm-6">
+                    <div class="detail-item">
+                        <span>Pet ID</span>
+                        <strong>PET-001</strong>
+                    </div>
+                </div>
+
+                <div class="col-sm-6">
+                    <div class="detail-item">
+                        <span>Gender</span>
+                        <strong>Male</strong>
+                    </div>
+                </div>
+
+                <div class="col-sm-6">
+                    <div class="detail-item">
+                        <span>Date of Birth</span>
+                        <strong>15 March 2023</strong>
+                    </div>
+                </div>
+
+                <div class="col-sm-6">
+                    <div class="detail-item">
+                        <span>Species</span>
+                        <strong>Dog</strong>
+                    </div>
+                </div>
+
+                <div class="col-sm-6">
+                    <div class="detail-item">
+                        <span>Breed</span>
+                        <strong>Golden Retriever</strong>
+                    </div>
+                </div>
+
+                <div class="col-sm-6">
+                    <div class="detail-item">
+                        <span>Weight</span>
+                        <strong>25 kg</strong>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<h4 class="mb-3">Health & Records</h4>
+
+<div class="row g-3">
+
+    <div class="col-md-4">
+        <a class="owner-shortcut" asp-action="MedicalHistory">
+            <span>📋</span>
+            <strong>Medical History</strong>
+            <small>View previous medical records</small>
+        </a>
+    </div>
+
+    <div class="col-md-4">
+        <a class="owner-shortcut" asp-action="VaccinationRecords">
+            <span>💉</span>
+            <strong>Vaccination Records</strong>
+            <small>View vaccination information</small>
+        </a>
+    </div>
+
+    <div class="col-md-4">
+        <a class="owner-shortcut" asp-action="BookAppointment">
+            <span>📅</span>
+            <strong>Book Appointment</strong>
+            <small>Schedule a clinic visit</small>
+        </a>
+    </div>
+
+</div>

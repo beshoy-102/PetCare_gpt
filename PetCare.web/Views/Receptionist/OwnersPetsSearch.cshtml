@@ -1,0 +1,88 @@
+﻿@{
+    Layout = "_ReceptionistLayout";
+    ViewData["Title"] = "Owners & Pets Search";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Owners & Pets Search</h2>
+        <p class="text-muted">Find owner contact details and basic pet information.</p>
+    </div>
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Search Records</h5>
+
+    <div class="row g-3">
+        <div class="col-md-5">
+            <label class="form-label">Search by Name or Phone</label>
+            <input class="form-control" placeholder="Enter owner name or phone number" />
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Pet Name</label>
+            <input class="form-control" placeholder="Enter pet name" />
+        </div>
+
+        <div class="col-md-3 d-flex align-items-end">
+            <button class="btn btn-primary w-100">Search</button>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Search Results</h5>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Owner ID</th>
+                    <th>Owner Name</th>
+                    <th>Phone</th>
+                    <th>Pet Name</th>
+                    <th>Species</th>
+                    <th>Breed</th>
+                    <th>Age</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>#O101</td>
+                    <td>Ahmed Hassan</td>
+                    <td>01012345678</td>
+                    <td>Max</td>
+                    <td>Dog</td>
+                    <td>Golden Retriever</td>
+                    <td>3 years</td>
+                </tr>
+
+                <tr>
+                    <td>#O102</td>
+                    <td>Mariam Ali</td>
+                    <td>01123456789</td>
+                    <td>Luna</td>
+                    <td>Cat</td>
+                    <td>Siamese</td>
+                    <td>2 years</td>
+                </tr>
+
+                <tr>
+                    <td>#O103</td>
+                    <td>Karim Adel</td>
+                    <td>01234567890</td>
+                    <td>Rocky</td>
+                    <td>Dog</td>
+                    <td>German Shepherd</td>
+                    <td>4 years</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="alert alert-light border mt-3 mb-0">
+        This screen displays basic owner and pet information only.
+        Medical records are not available to the receptionist.
+    </div>
+</div>

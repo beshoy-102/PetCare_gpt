@@ -1,0 +1,156 @@
+﻿@{
+    Layout = "_InventoryLayout";
+    ViewData["Title"] = "Stock Management";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Stock Management</h2>
+        <p class="text-muted">Monitor stock quantities and inventory movements.</p>
+    </div>
+
+    <button type="button" class="btn btn-primary">
+        + Record Stock Movement
+    </button>
+</div>
+
+<div class="row g-3 mb-4">
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Total Stock Units</p>
+            <h2>2,450</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Stock Added</p>
+            <h2>320</h2>
+            <small class="text-success">This month</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Stock Used</p>
+            <h2>185</h2>
+            <small class="text-muted">This month</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Pending Review</p>
+            <h2>4</h2>
+        </div>
+    </div>
+
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Record Stock Movement</h5>
+
+    <div class="row g-3">
+
+        <div class="col-md-4">
+            <label class="form-label">Item Name</label>
+            <select class="form-select">
+                <option>Select Item</option>
+                <option>Amoxicillin</option>
+                <option>Vitamin B Complex</option>
+                <option>Rabies Vaccine</option>
+                <option>DHPP Vaccine</option>
+            </select>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Movement Type</label>
+            <select class="form-select">
+                <option>Select Movement</option>
+                <option>Stock In</option>
+                <option>Stock Out</option>
+                <option>Adjustment</option>
+            </select>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Quantity</label>
+            <input type="number" class="form-control" placeholder="Enter quantity" />
+        </div>
+
+        <div class="col-md-8">
+            <label class="form-label">Notes</label>
+            <input class="form-control" placeholder="Reason or additional notes" />
+        </div>
+
+        <div class="col-md-4 d-flex align-items-end">
+            <button type="button" class="btn btn-primary w-100">
+                Record Movement
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Recent Stock Movements</h5>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Movement ID</th>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Movement Type</th>
+                    <th>Quantity</th>
+                    <th>Date</th>
+                    <th>Recorded By</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>#MOV101</td>
+                    <td>Amoxicillin</td>
+                    <td>Medication</td>
+                    <td><span class="badge bg-success">Stock In</span></td>
+                    <td>+50</td>
+                    <td>Dec 10, 2026</td>
+                    <td>Inventory Staff</td>
+                </tr>
+
+                <tr>
+                    <td>#MOV102</td>
+                    <td>Rabies Vaccine</td>
+                    <td>Vaccine</td>
+                    <td><span class="badge bg-warning text-dark">Stock Out</span></td>
+                    <td>-5</td>
+                    <td>Dec 10, 2026</td>
+                    <td>Inventory Staff</td>
+                </tr>
+
+                <tr>
+                    <td>#MOV103</td>
+                    <td>Vitamin B Complex</td>
+                    <td>Medication</td>
+                    <td><span class="badge bg-success">Stock In</span></td>
+                    <td>+30</td>
+                    <td>Dec 09, 2026</td>
+                    <td>Inventory Staff</td>
+                </tr>
+
+                <tr>
+                    <td>#MOV104</td>
+                    <td>DHPP Vaccine</td>
+                    <td>Vaccine</td>
+                    <td><span class="badge bg-warning text-dark">Stock Out</span></td>
+                    <td>-2</td>
+                    <td>Dec 08, 2026</td>
+                    <td>Inventory Staff</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

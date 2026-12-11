@@ -1,0 +1,203 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <span class="hero-label">WELCOME TO PETCARE CLINIC</span>
+
+                <h1 class="hero-title">
+                    The Best Care for Your
+                    <span class="highlight-text">Best Friend.</span>
+                </h1>
+
+                <p class="hero-description">
+                    We are dedicated to keeping your pets healthy and happy.
+                    From regular checkups to specialized treatments,
+                    your pet's well-being is our priority.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="btn btn-primary btn-lg"
+                       asp-controller="Home"
+                       asp-action="Services">
+                        Explore Our Services
+                    </a>
+
+                    <a class="btn btn-outline-secondary btn-lg"
+                       asp-controller="Home"
+                       asp-action="About">
+                        Learn More
+                    </a>
+                </div>
+
+                <div class="hero-features">
+                    <div>
+                        <strong>Professional</strong>
+                        <span>Veterinary Team</span>
+                    </div>
+
+                    <div>
+                        <strong>Complete</strong>
+                        <span>Pet Care Services</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="hero-image-area">
+                    <div class="hero-pet-icon">🐶</div>
+                    <div class="floating-pet-icon">🐾</div>
+                    <div class="hero-image-caption">
+                        <span>❤️</span>
+                        Care, Comfort & Compassion
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Services Preview -->
+<section class="section-padding" id="services">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">WHAT WE OFFER</span>
+            <h2>Our Main Services</h2>
+            <p>Everything your pet needs to live a healthy and happy life.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-icon">🩺</div>
+                    <h4>Medical Checkups</h4>
+                    <p>
+                        Regular health examinations to monitor your pet's
+                        condition and detect potential problems.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-icon">💉</div>
+                    <h4>Vaccination</h4>
+                    <p>
+                        Vaccination services that help protect pets
+                        against common diseases.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-icon">💊</div>
+                    <h4>Treatment & Medication</h4>
+                    <p>
+                        Professional care, treatment plans, and
+                        medications to support your pet's health.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-4">
+            <a class="btn btn-outline-primary"
+               asp-controller="Home"
+               asp-action="Services">
+                View All Services
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Why Choose Us -->
+<section class="why-us-section section-padding">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-5">
+                <span class="section-label">WHY PETCARE?</span>
+                <h2 class="section-title">
+                    Your Pet Deserves the Best Care
+                </h2>
+
+                <p class="section-description">
+                    At PetCare Clinic, we believe every pet deserves
+                    attention, compassion, and high-quality veterinary care.
+                    Our team works to make every visit comfortable and helpful.
+                </p>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="row g-3">
+
+                    <div class="col-sm-6">
+                        <div class="feature-card">
+                            <span>👩‍⚕️</span>
+                            <h5>Qualified Team</h5>
+                            <p>Dedicated veterinary professionals.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="feature-card">
+                            <span>🏥</span>
+                            <h5>Complete Care</h5>
+                            <p>Different services in one clinic.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="feature-card">
+                            <span>📅</span>
+                            <h5>Easy Appointments</h5>
+                            <p>Organized appointment scheduling.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="feature-card">
+                            <span>❤️</span>
+                            <h5>Pet First</h5>
+                            <p>Your pet's well-being comes first.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Call To Action -->
+<section class="cta-section">
+    <div class="container text-center">
+        <h2>Give Your Pet the Care They Deserve</h2>
+
+        <p>
+            Discover our services and learn more about our veterinary team.
+        </p>
+
+        <a class="btn btn-light btn-lg"
+           asp-controller="Home"
+           asp-action="Services">
+            Explore Our Services
+        </a>
+    </div>
+</section>

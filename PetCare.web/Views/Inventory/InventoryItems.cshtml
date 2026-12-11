@@ -1,0 +1,266 @@
+﻿@{
+    Layout = "_InventoryLayout";
+    ViewData["Title"] = "Inventory Items";
+
+    var activeTab = ViewBag.ActiveTab as string ?? "Medication";
+    var medicationActive = activeTab == "Medication";
+    var vaccineActive = activeTab == "Vaccine";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Inventory Items Management</h2>
+        <p class="text-muted">
+            Manage clinic medications and vaccines in one place.
+        </p>
+    </div>
+</div>
+
+<div class="owner-panel">
+
+    <!-- Category Tabs -->
+    <ul class="nav nav-tabs mb-4">
+
+        <li class="nav-item">
+            <a class="nav-link @(medicationActive ? "active" : "")"
+               asp-controller="Inventory"
+               asp-action="MedicationManagement">
+                Medications
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link @(vaccineActive ? "active" : "")"
+               asp-controller="Inventory"
+               asp-action="VaccineManagement">
+                Vaccines
+            </a>
+        </li>
+
+    </ul>
+
+    @if (medicationActive)
+    {
+        <div>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <h5>Medication Management</h5>
+                    <p class="text-muted mb-0">
+                        View and manage available medications.
+                    </p>
+                </div>
+
+                <button type="button" class="btn btn-primary">
+                    + Add Medication
+                </button>
+            </div>
+
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-4">
+                    <div class="owner-stat-card">
+                        <p class="text-muted mb-1">Total Medications</p>
+                        <h3>52</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="owner-stat-card">
+                        <p class="text-muted mb-1">Available</p>
+                        <h3>46</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="owner-stat-card">
+                        <p class="text-muted mb-1">Low Stock</p>
+                        <h3>6</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row g-3 mb-4">
+                <div class="col-md-8">
+                    <input class="form-control"
+                           placeholder="Search medication by name..." />
+                </div>
+
+                <div class="col-md-4">
+                    <select class="form-select">
+                        <option>All Stock Statuses</option>
+                        <option>Available</option>
+                        <option>Low Stock</option>
+                        <option>Out of Stock</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>Medication ID</th>
+                            <th>Name</th>
+                            <th>Dosage Form</th>
+                            <th>Quantity</th>
+                            <th>Expiry Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#MED101</td>
+                            <td>Amoxicillin</td>
+                            <td>Capsules</td>
+                            <td>120</td>
+                            <td>Aug 2027</td>
+                            <td><span class="badge bg-success">Available</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#MED102</td>
+                            <td>Vitamin B Complex</td>
+                            <td>Tablets</td>
+                            <td>65</td>
+                            <td>May 2027</td>
+                            <td><span class="badge bg-success">Available</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#MED103</td>
+                            <td>Antibiotic Syrup</td>
+                            <td>Syrup</td>
+                            <td>7</td>
+                            <td>Jan 2027</td>
+                            <td><span class="badge bg-warning text-dark">Low Stock</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#MED104</td>
+                            <td>Eye Drops</td>
+                            <td>Drops</td>
+                            <td>0</td>
+                            <td>Sep 2027</td>
+                            <td><span class="badge bg-danger">Out of Stock</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+
+    @if (vaccineActive)
+    {
+        <div>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <h5>Vaccine Management</h5>
+                    <p class="text-muted mb-0">
+                        View and manage available clinic vaccines.
+                    </p>
+                </div>
+
+                <button type="button" class="btn btn-primary">
+                    + Add Vaccine
+                </button>
+            </div>
+
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-4">
+                    <div class="owner-stat-card">
+                        <p class="text-muted mb-1">Total Vaccines</p>
+                        <h3>34</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="owner-stat-card">
+                        <p class="text-muted mb-1">Available</p>
+                        <h3>26</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="owner-stat-card">
+                        <p class="text-muted mb-1">Low Stock</p>
+                        <h3>8</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row g-3 mb-4">
+                <div class="col-md-8">
+                    <input class="form-control"
+                           placeholder="Search vaccine by name..." />
+                </div>
+
+                <div class="col-md-4">
+                    <select class="form-select">
+                        <option>All Stock Statuses</option>
+                        <option>Available</option>
+                        <option>Low Stock</option>
+                        <option>Out of Stock</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>Vaccine ID</th>
+                            <th>Name</th>
+                            <th>Target Species</th>
+                            <th>Quantity</th>
+                            <th>Expiry Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#VAC101</td>
+                            <td>Rabies Vaccine</td>
+                            <td>Dogs & Cats</td>
+                            <td>8</td>
+                            <td>Mar 2027</td>
+                            <td><span class="badge bg-warning text-dark">Low Stock</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#VAC102</td>
+                            <td>DHPP Vaccine</td>
+                            <td>Dogs</td>
+                            <td>4</td>
+                            <td>Feb 2027</td>
+                            <td><span class="badge bg-danger">Critical</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#VAC103</td>
+                            <td>FVRCP Vaccine</td>
+                            <td>Cats</td>
+                            <td>30</td>
+                            <td>Nov 2027</td>
+                            <td><span class="badge bg-success">Available</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#VAC104</td>
+                            <td>Canine Influenza</td>
+                            <td>Dogs</td>
+                            <td>18</td>
+                            <td>Jul 2027</td>
+                            <td><span class="badge bg-success">Available</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+
+</div>

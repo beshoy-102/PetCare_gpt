@@ -1,0 +1,137 @@
+﻿@{
+    Layout = "_InventoryLayout";
+    ViewData["Title"] = "Inventory Dashboard";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Inventory Dashboard</h2>
+        <p class="text-muted">Monitor clinic medications, vaccines and stock levels.</p>
+    </div>
+    <span class="badge bg-success">Inventory Overview</span>
+</div>
+
+<div class="row g-3 mb-4">
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted mb-1">Total Items</p>
+            <h2>86</h2>
+            <small class="text-muted">Medications and vaccines</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted mb-1">Available Items</p>
+            <h2>72</h2>
+            <small class="text-success">Currently in stock</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted mb-1">Low Stock</p>
+            <h2>9</h2>
+            <small class="text-warning">Need restocking</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted mb-1">Expiring Soon</p>
+            <h2>5</h2>
+            <small class="text-danger">Check expiry dates</small>
+        </div>
+    </div>
+
+</div>
+
+<div class="row g-4">
+
+    <div class="col-lg-8">
+        <div class="owner-panel">
+            <h5 class="mb-3">Inventory Summary</h5>
+
+            <div class="table-responsive">
+                <table class="table align-middle">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Category</th>
+                            <th>Quantity</th>
+                            <th>Stock Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Amoxicillin</td>
+                            <td>Medication</td>
+                            <td>120</td>
+                            <td><span class="badge bg-success">Available</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Rabies Vaccine</td>
+                            <td>Vaccine</td>
+                            <td>8</td>
+                            <td><span class="badge bg-warning text-dark">Low Stock</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Vitamin B Complex</td>
+                            <td>Medication</td>
+                            <td>65</td>
+                            <td><span class="badge bg-success">Available</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>DHPP Vaccine</td>
+                            <td>Vaccine</td>
+                            <td>4</td>
+                            <td><span class="badge bg-danger">Critical</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="owner-panel">
+            <h5 class="mb-3">Quick Actions</h5>
+
+            <div class="d-grid gap-3">
+                <a asp-action="MedicationManagement"
+                   class="btn btn-primary">
+                    Manage Medications
+                </a>
+
+                <a asp-action="VaccineManagement"
+                   class="btn btn-outline-primary">
+                    Manage Vaccines
+                </a>
+
+                <a asp-action="StockManagement"
+                   class="btn btn-outline-primary">
+                    Manage Stock
+                </a>
+
+                <a asp-action="LowStockExpiryAlerts"
+                   class="btn btn-outline-danger">
+                    View Inventory Alerts
+                </a>
+            </div>
+        </div>
+
+        <div class="owner-panel mt-4">
+            <h5>Inventory Reminder</h5>
+            <p class="text-muted mb-0">
+                Regularly review stock quantities and expiry dates
+                to maintain safe and available clinic supplies.
+            </p>
+        </div>
+    </div>
+
+</div>

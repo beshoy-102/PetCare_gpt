@@ -1,0 +1,87 @@
+﻿@{
+    Layout = "_ReceptionistLayout";
+    ViewData["Title"] = "Register Owner and Pet";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Register Owner / Pet</h2>
+        <p class="text-muted">Create a new owner record and register their pet.</p>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-6">
+        <div class="owner-panel">
+            <h5 class="mb-3">Owner Information</h5>
+
+            <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input class="form-control" placeholder="Enter owner's full name" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" placeholder="example@email.com" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Phone Number</label>
+                <input class="form-control" placeholder="Enter phone number" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Address</label>
+                <textarea class="form-control" rows="3" placeholder="Enter address"></textarea>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="owner-panel">
+            <h5 class="mb-3">Pet Information</h5>
+
+            <div class="mb-3">
+                <label class="form-label">Pet Name</label>
+                <input class="form-control" placeholder="Enter pet name" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Species</label>
+                <select class="form-select">
+                    <option>Select Species</option>
+                    <option>Dog</option>
+                    <option>Cat</option>
+                    <option>Bird</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Breed</label>
+                <input class="form-control" placeholder="Enter breed" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Date of Birth</label>
+                <input type="date" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Gender</label>
+                <select class="form-select">
+                    <option>Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel mt-4">
+    <div class="d-flex justify-content-end gap-2">
+        <button type="reset" class="btn btn-outline-secondary">Clear Form</button>
+        <button type="button" class="btn btn-primary">Register Owner & Pet</button>
+    </div>
+</div>

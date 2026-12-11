@@ -1,0 +1,96 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - PetCare Receptionist</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+
+<body class="owner-body">
+
+    <div class="owner-topbar">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+                PetCare
+            </a>
+
+            <div class="d-flex align-items-center gap-3">
+                <span class="text-muted">Receptionist Portal</span>
+                <a asp-controller="Home" asp-action="Index"
+                   class="btn btn-outline-secondary btn-sm">
+                    Public Website
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="owner-shell">
+
+        <aside class="owner-sidebar">
+            <div class="sidebar-heading">
+                <h5>Receptionist</h5>
+                <small>Clinic Operations</small>
+            </div>
+
+            <nav class="d-flex flex-column gap-2">
+
+                <a asp-controller="Receptionist" asp-action="Dashboard"
+                   class="owner-shortcut">
+                    Dashboard
+                </a>
+
+                <a asp-controller="Receptionist" asp-action="AppointmentManagement"
+                   class="owner-shortcut">
+                    Appointment Management
+                </a>
+
+                <a asp-controller="Receptionist" asp-action="EmergencyRequests"
+                   class="owner-shortcut">
+                    Emergency Requests
+                </a>
+
+                <a asp-controller="Receptionist" asp-action="OwnersPetsSearch"
+                   class="owner-shortcut">
+                    Owners & Pets Search
+                </a>
+
+                <a asp-controller="Receptionist" asp-action="RegisterOwnerPet"
+                   class="owner-shortcut">
+                    Register Owner / Pet
+                </a>
+
+                <a asp-controller="Receptionist" asp-action="CheckInAppointmentStatus"
+                   class="owner-shortcut">
+                    Check-in & Status
+                </a>
+
+                <a asp-controller="Receptionist" asp-action="StaffAvailability"
+                   class="owner-shortcut">
+                    Staff Availability
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a asp-controller="Home" asp-action="Index"
+                   class="owner-shortcut">
+                    Back to Website
+                </a>
+            </div>
+        </aside>
+
+        <main class="owner-main">
+            @RenderBody()
+        </main>
+
+    </div>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

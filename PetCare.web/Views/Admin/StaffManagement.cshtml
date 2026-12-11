@@ -1,0 +1,80 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Staff Management";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Staff Management</h2>
+        <p class="text-muted">Manage clinic employees and their account information.</p>
+    </div>
+    <button type="button" class="btn btn-primary">+ Add Staff Member</button>
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Staff Search</h5>
+    <div class="row g-3">
+        <div class="col-md-5">
+            <input class="form-control" placeholder="Search staff name or email" />
+        </div>
+        <div class="col-md-4">
+            <select class="form-select">
+                <option>All Professions</option>
+                <option>Veterinarian</option>
+                <option>Receptionist</option>
+                <option>Inventory Staff</option>
+            </select>
+        </div>
+        <div class="col-md-3">
+            <button class="btn btn-primary w-100">Search</button>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Staff Directory</h5>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Staff ID</th>
+                    <th>Name</th>
+                    <th>Profession</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#S101</td>
+                    <td>Dr. Sara Ahmed</td>
+                    <td>Veterinarian</td>
+                    <td>sara@example.com</td>
+                    <td>01011112222</td>
+                    <td><span class="badge bg-success">Active</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                </tr>
+                <tr>
+                    <td>#S102</td>
+                    <td>Omar Hassan</td>
+                    <td>Receptionist</td>
+                    <td>omar@example.com</td>
+                    <td>01022223333</td>
+                    <td><span class="badge bg-success">Active</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                </tr>
+                <tr>
+                    <td>#S103</td>
+                    <td>Mona Ali</td>
+                    <td>Inventory Staff</td>
+                    <td>mona@example.com</td>
+                    <td>01033334444</td>
+                    <td><span class="badge bg-secondary">Inactive</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

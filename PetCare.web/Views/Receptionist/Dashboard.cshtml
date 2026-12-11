@@ -1,0 +1,124 @@
+﻿
+@{
+    Layout = "_ReceptionistLayout";
+    ViewData["Title"] = "Receptionist Dashboard";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Receptionist Dashboard</h2>
+        <p class="text-muted">Welcome back! Here is today's clinic overview.</p>
+    </div>
+    <span class="badge bg-success">Reception Desk</span>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted mb-1">Today's Appointments</p>
+            <h2>24</h2>
+            <small class="text-success">Scheduled today</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted mb-1">Checked In</p>
+            <h2>12</h2>
+            <small class="text-success">Already arrived</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted mb-1">Waiting</p>
+            <h2>7</h2>
+            <small class="text-warning">Waiting for service</small>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted mb-1">Emergency Requests</p>
+            <h2>3</h2>
+            <small class="text-danger">Require attention</small>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="owner-panel">
+            <h5 class="mb-3">Today's Appointments</h5>
+
+            <div class="table-responsive">
+                <table class="table align-middle">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Owner</th>
+                            <th>Pet</th>
+                            <th>Veterinarian</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>09:00 AM</td>
+                            <td>Ahmed Hassan</td>
+                            <td>Max</td>
+                            <td>Dr. Sara</td>
+                            <td><span class="badge bg-success">Checked In</span></td>
+                        </tr>
+                        <tr>
+                            <td>10:00 AM</td>
+                            <td>Mariam Ali</td>
+                            <td>Luna</td>
+                            <td>Dr. Omar</td>
+                            <td><span class="badge bg-warning text-dark">Waiting</span></td>
+                        </tr>
+                        <tr>
+                            <td>11:30 AM</td>
+                            <td>Karim Adel</td>
+                            <td>Rocky</td>
+                            <td>Dr. Sara</td>
+                            <td><span class="badge bg-secondary">Scheduled</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="owner-panel">
+            <h5 class="mb-3">Quick Actions</h5>
+
+            <div class="d-grid gap-3">
+                <a asp-action="AppointmentManagement" class="btn btn-primary">
+                    Manage Appointments
+                </a>
+
+                <a asp-action="RegisterOwnerPet" class="btn btn-outline-primary">
+                    Register New Owner / Pet
+                </a>
+
+                <a asp-action="OwnersPetsSearch" class="btn btn-outline-primary">
+                    Search Owners & Pets
+                </a>
+
+                <a asp-action="EmergencyRequests" class="btn btn-outline-danger">
+                    View Emergency Requests
+                </a>
+            </div>
+        </div>
+
+        <div class="owner-panel mt-4">
+            <h5>Reception Notes</h5>
+            <p class="text-muted mb-0">
+                Remember to update appointment status after each check-in.
+                Emergency requests should be reviewed promptly.
+            </p>
+        </div>
+    </div>
+</div>

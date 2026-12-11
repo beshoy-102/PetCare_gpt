@@ -1,0 +1,96 @@
+﻿@{
+    Layout = "_ReceptionistLayout";
+    ViewData["Title"] = "Emergency Requests";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Emergency Requests</h2>
+        <p class="text-muted">Review emergency requests submitted by pet owners.</p>
+    </div>
+    <span class="badge bg-danger">Urgent Attention</span>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">New Requests</p>
+            <h2>2</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Under Review</p>
+            <h2>1</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Total Today</p>
+            <h2>3</h2>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Emergency Requests List</h5>
+
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>Request ID</th>
+                    <th>Owner</th>
+                    <th>Pet</th>
+                    <th>Contact</th>
+                    <th>Request Time</th>
+                    <th>Description</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>#ER101</td>
+                    <td>Ahmed Hassan</td>
+                    <td>Max</td>
+                    <td>01012345678</td>
+                    <td>09:15 AM</td>
+                    <td>Needs urgent veterinary attention</td>
+                    <td><span class="badge bg-danger">High</span></td>
+                    <td><span class="badge bg-warning text-dark">New</span></td>
+                </tr>
+
+                <tr>
+                    <td>#ER102</td>
+                    <td>Mariam Ali</td>
+                    <td>Luna</td>
+                    <td>01123456789</td>
+                    <td>10:20 AM</td>
+                    <td>Owner requested an urgent visit</td>
+                    <td><span class="badge bg-danger">High</span></td>
+                    <td><span class="badge bg-info text-dark">Under Review</span></td>
+                </tr>
+
+                <tr>
+                    <td>#ER103</td>
+                    <td>Karim Adel</td>
+                    <td>Rocky</td>
+                    <td>01234567890</td>
+                    <td>11:05 AM</td>
+                    <td>Emergency appointment request</td>
+                    <td><span class="badge bg-warning text-dark">Medium</span></td>
+                    <td><span class="badge bg-warning text-dark">New</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="alert alert-info mt-3 mb-0">
+        Receptionists can review requests and coordinate with the veterinary team.
+        Medical assessment is handled by veterinarians.
+    </div>
+</div>

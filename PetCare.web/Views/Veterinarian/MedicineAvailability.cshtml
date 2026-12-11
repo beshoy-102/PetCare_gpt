@@ -1,0 +1,69 @@
+﻿@{
+    Layout = "_VeterinarianLayout";
+    ViewData["Title"] = "Medicine & Vaccine Availability";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">CLINIC INVENTORY VIEW</span>
+        <h1>Medicine & Vaccine Availability</h1>
+        <p>Check the availability of clinic medical supplies.</p>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <div class="row g-3 mb-4">
+        <div class="col-md-6">
+            <label class="form-label">Search Item</label>
+            <input type="text" class="form-control"
+                   placeholder="Search medication or vaccine" />
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Category</label>
+            <select class="form-select">
+                <option>All Categories</option>
+                <option>Medication</option>
+                <option>Vaccine</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Available Quantity</th>
+                    <th>Availability</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Medication Sample A</td>
+                    <td>Medication</td>
+                    <td>45</td>
+                    <td><span class="status-badge status-completed">Available</span></td>
+                </tr>
+                <tr>
+                    <td>Medication Sample B</td>
+                    <td>Medication</td>
+                    <td>8</td>
+                    <td><span class="status-badge status-pending">Low Stock</span></td>
+                </tr>
+                <tr>
+                    <td>Vaccine Sample A</td>
+                    <td>Vaccine</td>
+                    <td>20</td>
+                    <td><span class="status-badge status-completed">Available</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="text-muted mb-0">
+        Inventory quantities are sample values. Contact inventory staff
+        for stock updates.
+    </p>
+</div>

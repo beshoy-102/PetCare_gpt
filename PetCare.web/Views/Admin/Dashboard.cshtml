@@ -1,0 +1,102 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Admin Dashboard</h2>
+        <p class="text-muted">Monitor and manage the PetCare clinic system.</p>
+    </div>
+    <span class="badge bg-primary">Administrator</span>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Total Users</p>
+            <h2>248</h2>
+            <small class="text-success">Registered accounts</small>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Staff Members</p>
+            <h2>18</h2>
+            <small class="text-muted">Clinic employees</small>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Appointments Today</p>
+            <h2>24</h2>
+            <small class="text-success">Today's bookings</small>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Pending Reports</p>
+            <h2>7</h2>
+            <small class="text-warning">Require review</small>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="owner-panel">
+            <h5 class="mb-3">Recent System Activity</h5>
+            <div class="table-responsive">
+                <table class="table align-middle">
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>Performed By</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>New staff account created</td>
+                            <td>Admin</td>
+                            <td>Dec 11, 2026</td>
+                            <td><span class="badge bg-success">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Research publication submitted</td>
+                            <td>Dr. Sara</td>
+                            <td>Dec 11, 2026</td>
+                            <td><span class="badge bg-warning text-dark">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>Lost pet report submitted</td>
+                            <td>Owner</td>
+                            <td>Dec 10, 2026</td>
+                            <td><span class="badge bg-info text-dark">Under Review</span></td>
+                        </tr>
+                        <tr>
+                            <td>Clinic service updated</td>
+                            <td>Admin</td>
+                            <td>Dec 09, 2026</td>
+                            <td><span class="badge bg-success">Completed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="owner-panel">
+            <h5 class="mb-3">Management Shortcuts</h5>
+            <div class="d-grid gap-2">
+                <a asp-action="UserManagement" class="btn btn-primary">Manage Users</a>
+                <a asp-action="StaffManagement" class="btn btn-outline-primary">Manage Staff</a>
+                <a asp-action="AppointmentOversight" class="btn btn-outline-primary">View Appointments</a>
+                <a asp-action="InventoryOversight" class="btn btn-outline-primary">Review Inventory</a>
+                <a asp-action="ReportsStatistics" class="btn btn-outline-secondary">View Reports</a>
+            </div>
+        </div>
+    </div>
+</div>

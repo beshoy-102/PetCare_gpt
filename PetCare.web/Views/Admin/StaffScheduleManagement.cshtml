@@ -1,0 +1,98 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Staff Schedule Management";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Staff Schedule Management</h2>
+        <p class="text-muted">Create and manage staff working schedules.</p>
+    </div>
+    <button type="button" class="btn btn-primary">+ Add Schedule</button>
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Create Staff Schedule</h5>
+    <div class="row g-3">
+        <div class="col-md-4">
+            <label class="form-label">Staff Member</label>
+            <select class="form-select">
+                <option>Select Staff</option>
+                <option>Dr. Sara Ahmed</option>
+                <option>Omar Hassan</option>
+                <option>Mona Ali</option>
+            </select>
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">Day</label>
+            <select class="form-select">
+                <option>Sunday</option>
+                <option>Monday</option>
+                <option>Tuesday</option>
+                <option>Wednesday</option>
+                <option>Thursday</option>
+                <option>Friday</option>
+                <option>Saturday</option>
+            </select>
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">Start Time</label>
+            <input type="time" class="form-control" />
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">End Time</label>
+            <input type="time" class="form-control" />
+        </div>
+        <div class="col-md-2 d-flex align-items-end">
+            <button class="btn btn-primary w-100">Save Schedule</button>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Current Staff Schedules</h5>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Staff Member</th>
+                    <th>Profession</th>
+                    <th>Day</th>
+                    <th>Start</th>
+                    <th>End</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Dr. Sara Ahmed</td>
+                    <td>Veterinarian</td>
+                    <td>Sunday</td>
+                    <td>09:00 AM</td>
+                    <td>03:00 PM</td>
+                    <td><span class="badge bg-success">Active</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                </tr>
+                <tr>
+                    <td>Omar Hassan</td>
+                    <td>Receptionist</td>
+                    <td>Monday</td>
+                    <td>08:00 AM</td>
+                    <td>04:00 PM</td>
+                    <td><span class="badge bg-success">Active</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                </tr>
+                <tr>
+                    <td>Mona Ali</td>
+                    <td>Inventory Staff</td>
+                    <td>Tuesday</td>
+                    <td>10:00 AM</td>
+                    <td>06:00 PM</td>
+                    <td><span class="badge bg-success">Active</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

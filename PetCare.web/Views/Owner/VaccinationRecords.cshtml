@@ -1,0 +1,60 @@
+﻿@{
+    Layout = "_OwnerLayout";
+    ViewData["Title"] = "Vaccination Records";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">VACCINATION TRACKER</span>
+        <h1>Vaccination Records</h1>
+        <p>Keep track of your pets' vaccination information.</p>
+    </div>
+</div>
+
+<div class="owner-panel mb-4">
+    <label class="form-label">Select Pet</label>
+    <select class="form-select" style="max-width:300px">
+        <option>Max - Golden Retriever</option>
+        <option>Luna - Persian Cat</option>
+    </select>
+</div>
+
+<div class="owner-panel">
+    <h4 class="mb-4">Max's Vaccination Records</h4>
+
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>Vaccine</th>
+                    <th>Date Administered</th>
+                    <th>Next Due Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Vaccine Sample A</td>
+                    <td>15 March 2026</td>
+                    <td>15 March 2027</td>
+                    <td><span class="status-badge status-completed">Recorded</span></td>
+                </tr>
+
+                <tr>
+                    <td>Vaccine Sample B</td>
+                    <td>20 June 2026</td>
+                    <td>20 June 2027</td>
+                    <td><span class="status-badge status-completed">Recorded</span></td>
+                </tr>
+
+                <tr>
+                    <td>Vaccine Sample C</td>
+                    <td>Not recorded</td>
+                    <td>To be determined</td>
+                    <td><span class="status-badge status-pending">Pending</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

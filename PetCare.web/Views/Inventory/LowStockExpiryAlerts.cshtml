@@ -1,0 +1,149 @@
+﻿
+@{
+    Layout = "_InventoryLayout";
+    ViewData["Title"] = "Low Stock & Expiry Alerts";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Low Stock & Expiry Alerts</h2>
+        <p class="text-muted">
+            Review items that require restocking or expiry follow-up.
+        </p>
+    </div>
+
+    <span class="badge bg-danger">Attention Required</span>
+</div>
+
+<div class="row g-3 mb-4">
+
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Low Stock Items</p>
+            <h2>9</h2>
+            <small class="text-warning">Below minimum quantity</small>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Expiring Soon</p>
+            <h2>5</h2>
+            <small class="text-danger">Within the next 90 days</small>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Out of Stock</p>
+            <h2>2</h2>
+            <small class="text-danger">Currently unavailable</small>
+        </div>
+    </div>
+
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Low Stock Alerts</h5>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Current Quantity</th>
+                    <th>Minimum Quantity</th>
+                    <th>Alert Level</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>DHPP Vaccine</td>
+                    <td>Vaccine</td>
+                    <td>4</td>
+                    <td>10</td>
+                    <td><span class="badge bg-danger">Critical</span></td>
+                </tr>
+
+                <tr>
+                    <td>Rabies Vaccine</td>
+                    <td>Vaccine</td>
+                    <td>8</td>
+                    <td>15</td>
+                    <td><span class="badge bg-warning text-dark">Low</span></td>
+                </tr>
+
+                <tr>
+                    <td>Antibiotic Syrup</td>
+                    <td>Medication</td>
+                    <td>7</td>
+                    <td>20</td>
+                    <td><span class="badge bg-warning text-dark">Low</span></td>
+                </tr>
+
+                <tr>
+                    <td>Eye Drops</td>
+                    <td>Medication</td>
+                    <td>0</td>
+                    <td>10</td>
+                    <td><span class="badge bg-danger">Out of Stock</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Expiry Date Alerts</h5>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Batch Number</th>
+                    <th>Expiry Date</th>
+                    <th>Remaining Time</th>
+                    <th>Alert</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Antibiotic Syrup</td>
+                    <td>Medication</td>
+                    <td>B-2026-11</td>
+                    <td>Jan 15, 2027</td>
+                    <td>35 Days</td>
+                    <td><span class="badge bg-danger">Urgent</span></td>
+                </tr>
+
+                <tr>
+                    <td>Rabies Vaccine</td>
+                    <td>Vaccine</td>
+                    <td>B-2026-18</td>
+                    <td>Feb 20, 2027</td>
+                    <td>71 Days</td>
+                    <td><span class="badge bg-warning text-dark">Expiring Soon</span></td>
+                </tr>
+
+                <tr>
+                    <td>Vitamin B Complex</td>
+                    <td>Medication</td>
+                    <td>B-2026-25</td>
+                    <td>Mar 05, 2027</td>
+                    <td>84 Days</td>
+                    <td><span class="badge bg-warning text-dark">Expiring Soon</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="alert alert-info mt-3 mb-0">
+        Expiry alerts are based on sample dates.
+        Items approaching expiry should be reviewed according to clinic procedures.
+    </div>
+</div>

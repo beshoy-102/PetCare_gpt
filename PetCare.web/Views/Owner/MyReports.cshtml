@@ -1,0 +1,42 @@
+﻿@{
+    Layout = "_OwnerLayout";
+    ViewData["Title"] = "My Lost & Found Reports";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">YOUR REPORTS</span>
+        <h1>My Lost & Found Reports</h1>
+        <p>View and track the reports submitted through your account.</p>
+    </div>
+</div>
+
+<div class="owner-panel">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4>Submitted Reports</h4>
+        <a class="btn btn-primary"
+           asp-controller="Home" asp-action="LostAndFound">
+            View Public Reports
+        </a>
+    </div>
+
+    <div class="report-owner-card">
+        <div class="lostfound-icon">🐕</div>
+
+        <div class="flex-grow-1">
+            <span class="report-badge lost-badge">Lost Pet</span>
+            <h5>Max</h5>
+            <p class="mb-1">Report ID: LFR-001</p>
+            <p class="mb-1">Submitted: 12 December 2026</p>
+            <p class="mb-0">Location: Sample Location</p>
+        </div>
+
+        <span class="status-badge status-pending">Under Review</span>
+    </div>
+
+    <p class="text-muted mt-3 mb-0">
+        Sample report displayed for demonstration purposes.
+    </p>
+
+</div>

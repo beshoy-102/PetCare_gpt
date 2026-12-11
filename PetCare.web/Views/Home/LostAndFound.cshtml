@@ -1,0 +1,58 @@
+﻿@{
+    ViewData["Title"] = "Lost & Found";
+}
+
+<section class="inner-hero">
+    <div class="container text-center">
+        <span class="section-label">HELP REUNITE PETS</span>
+        <h1>Lost & Found Pets</h1>
+        <p>Help owners reconnect with their missing pets.</p>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+
+        <div class="lostfound-intro">
+            <div>
+                <h3>Looking for a missing pet?</h3>
+                <p>Browse the reports below and help spread the word.</p>
+            </div>
+
+            <a class="btn btn-primary"
+               asp-controller="Home"
+               asp-action="Login">
+                Report a Lost or Found Pet
+            </a>
+        </div>
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-md-6">
+                <div class="lostfound-card">
+                    <div class="lostfound-icon">🐕</div>
+                    <span class="report-badge lost-badge">Lost Pet</span>
+                    <h4>Lost Dog</h4>
+                    <p><strong>Location:</strong> Sample Location</p>
+                    <p><strong>Description:</strong> Details will appear here.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="lostfound-card">
+                    <div class="lostfound-icon">🐈</div>
+                    <span class="report-badge found-badge">Found Pet</span>
+                    <h4>Found Cat</h4>
+                    <p><strong>Location:</strong> Sample Location</p>
+                    <p><strong>Description:</strong> Details will appear here.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="text-muted text-center mt-4">
+            Sample reports are displayed for demonstration purposes.
+        </p>
+
+    </div>
+</section>

@@ -1,0 +1,86 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Pet Matches Management";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Pet Matches Management</h2>
+        <p class="text-muted">Review possible matches between lost and found pet reports.</p>
+    </div>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Possible Matches</p>
+            <h2>12</h2>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Under Review</p>
+            <h2>5</h2>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <p class="text-muted">Confirmed Matches</p>
+            <h2>7</h2>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Potential Pet Matches</h5>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Match ID</th>
+                    <th>Lost Report</th>
+                    <th>Found Report</th>
+                    <th>Pet Description</th>
+                    <th>Location</th>
+                    <th>Match Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#M101</td>
+                    <td>#LF101 - Max</td>
+                    <td>#LF108 - Unknown Dog</td>
+                    <td>Golden Retriever, Brown</td>
+                    <td>Nasr City</td>
+                    <td><span class="badge bg-warning text-dark">Under Review</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Review</button></td>
+                </tr>
+                <tr>
+                    <td>#M102</td>
+                    <td>#LF105 - Luna</td>
+                    <td>#LF110 - White Cat</td>
+                    <td>White Cat, Blue Eyes</td>
+                    <td>Heliopolis</td>
+                    <td><span class="badge bg-success">Confirmed</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">View</button></td>
+                </tr>
+                <tr>
+                    <td>#M103</td>
+                    <td>#LF103 - Rocky</td>
+                    <td>#LF112 - Found Dog</td>
+                    <td>German Shepherd</td>
+                    <td>Maadi</td>
+                    <td><span class="badge bg-warning text-dark">Under Review</span></td>
+                    <td><button class="btn btn-sm btn-outline-primary">Review</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="alert alert-info mt-3 mb-0">
+        Possible matches should be reviewed before being treated as confirmed.
+        A suggested match does not automatically mean the pets are the same.
+    </div>
+</div>

@@ -1,0 +1,105 @@
+﻿@{
+    Layout = "_ReceptionistLayout";
+    ViewData["Title"] = "Staff Availability";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Staff Availability</h2>
+        <p class="text-muted">Check staff schedules before arranging appointments.</p>
+    </div>
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Filter Staff Schedule</h5>
+
+    <div class="row g-3">
+        <div class="col-md-5">
+            <label class="form-label">Staff Member</label>
+            <select class="form-select">
+                <option>All Staff</option>
+                <option>Dr. Sara</option>
+                <option>Dr. Omar</option>
+                <option>Dr. Ali</option>
+            </select>
+        </div>
+
+        <div class="col-md-5">
+            <label class="form-label">Day</label>
+            <select class="form-select">
+                <option>All Days</option>
+                <option>Sunday</option>
+                <option>Monday</option>
+                <option>Tuesday</option>
+                <option>Wednesday</option>
+                <option>Thursday</option>
+            </select>
+        </div>
+
+        <div class="col-md-2 d-flex align-items-end">
+            <button class="btn btn-primary w-100">Filter</button>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Staff Weekly Schedule</h5>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Staff Member</th>
+                    <th>Profession</th>
+                    <th>Day</th>
+                    <th>Start Time</th>
+                    <th>End Time</th>
+                    <th>Availability</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Dr. Sara</td>
+                    <td>Veterinarian</td>
+                    <td>Sunday</td>
+                    <td>09:00 AM</td>
+                    <td>03:00 PM</td>
+                    <td><span class="badge bg-success">Available</span></td>
+                </tr>
+
+                <tr>
+                    <td>Dr. Omar</td>
+                    <td>Veterinarian</td>
+                    <td>Sunday</td>
+                    <td>10:00 AM</td>
+                    <td>04:00 PM</td>
+                    <td><span class="badge bg-success">Available</span></td>
+                </tr>
+
+                <tr>
+                    <td>Dr. Ali</td>
+                    <td>Veterinarian</td>
+                    <td>Monday</td>
+                    <td>12:00 PM</td>
+                    <td>06:00 PM</td>
+                    <td><span class="badge bg-warning text-dark">Limited</span></td>
+                </tr>
+
+                <tr>
+                    <td>Dr. Sara</td>
+                    <td>Veterinarian</td>
+                    <td>Tuesday</td>
+                    <td>09:00 AM</td>
+                    <td>03:00 PM</td>
+                    <td><span class="badge bg-success">Available</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="alert alert-light border mt-3 mb-0">
+        Schedule information helps receptionists select suitable appointment times.
+        Actual availability should be confirmed before booking.
+    </div>
+</div>

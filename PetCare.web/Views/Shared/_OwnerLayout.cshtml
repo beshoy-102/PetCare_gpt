@@ -1,0 +1,61 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - PetCare Owner</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<body class="owner-body">
+
+    <header class="owner-topbar">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <a class="owner-logo" asp-controller="Home" asp-action="Index">
+                PetCare
+            </a>
+
+            <div class="d-flex align-items-center gap-3">
+                <span class="owner-welcome">Welcome, Pet Owner</span>
+                <a class="btn btn-outline-primary btn-sm"
+                   asp-controller="Home" asp-action="Index">
+                    Public Website
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="owner-shell">
+
+        <aside class="owner-sidebar">
+            <div class="sidebar-heading">OWNER PORTAL</div>
+
+            <a asp-controller="Owner" asp-action="Dashboard">Dashboard</a>
+            <a asp-controller="Owner" asp-action="MyPets">My Pets</a>
+            <a asp-controller="Owner" asp-action="BookAppointment">Book Appointment</a>
+            <a asp-controller="Owner" asp-action="MyAppointments">My Appointments</a>
+            <a asp-controller="Owner" asp-action="MedicalHistory">Medical History</a>
+            <a asp-controller="Owner" asp-action="VaccinationRecords">Vaccination Records</a>
+            <a asp-controller="Owner" asp-action="MyReports">My Lost & Found Reports</a>
+            <a asp-controller="Owner" asp-action="MyProfile">My Profile</a>
+
+            <div class="sidebar-bottom">
+                <a asp-controller="Home" asp-action="Login">Logout</a>
+            </div>
+        </aside>
+
+        <main class="owner-main">
+            @RenderBody()
+        </main>
+
+    </div>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

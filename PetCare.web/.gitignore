@@ -1,0 +1,16 @@
+
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Visual Studio cache
+*.cache
+
+# Operating system files
+.DS_Store
+Thumbs.db

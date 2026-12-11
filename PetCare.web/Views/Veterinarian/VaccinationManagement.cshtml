@@ -1,0 +1,103 @@
+﻿@{
+    Layout = "_VeterinarianLayout";
+    ViewData["Title"] = "Vaccination Management";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">VACCINATION CENTER</span>
+        <h1>Vaccination Management</h1>
+        <p>Review and document pet vaccination records.</p>
+    </div>
+</div>
+
+<div class="owner-panel form-panel">
+    <h4 class="mb-4">Record Vaccination</h4>
+
+    <form>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">Select Pet</label>
+                <select class="form-select">
+                    <option>Choose Pet</option>
+                    <option>Max - PET-001</option>
+                    <option>Luna - PET-002</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Select Vaccine</label>
+                <select class="form-select">
+                    <option>Choose Vaccine</option>
+                    <option>Vaccine Sample A</option>
+                    <option>Vaccine Sample B</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Administration Date</label>
+                <input type="date" class="form-control" />
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Next Due Date</label>
+                <input type="date" class="form-control" />
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Related Appointment</label>
+                <select class="form-select">
+                    <option>Select Appointment</option>
+                    <option>APT-101</option>
+                    <option>APT-102</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Notes</label>
+                <input type="text" class="form-control"
+                       placeholder="Additional notes" />
+            </div>
+
+            <div class="col-12">
+                <button type="button" class="btn btn-primary">
+                    Save Vaccination Record
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="owner-panel">
+    <h4 class="mb-3">Recent Vaccination Records</h4>
+
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>Pet</th>
+                    <th>Vaccine</th>
+                    <th>Administration Date</th>
+                    <th>Next Due Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Max</td>
+                    <td>Vaccine Sample A</td>
+                    <td>15 Mar 2026</td>
+                    <td>15 Mar 2027</td>
+                    <td><span class="status-badge status-completed">Recorded</span></td>
+                </tr>
+                <tr>
+                    <td>Luna</td>
+                    <td>Vaccine Sample B</td>
+                    <td>20 Jun 2026</td>
+                    <td>20 Jun 2027</td>
+                    <td><span class="status-badge status-completed">Recorded</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

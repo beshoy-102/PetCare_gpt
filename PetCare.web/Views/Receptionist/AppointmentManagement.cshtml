@@ -1,0 +1,110 @@
+﻿@{
+    Layout = "_ReceptionistLayout";
+    ViewData["Title"] = "Appointment Management";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Appointment Management</h2>
+        <p class="text-muted">View and manage clinic appointments.</p>
+    </div>
+    <a asp-action="CheckInAppointmentStatus" class="btn btn-primary">
+        Check-in Management
+    </a>
+</div>
+
+<div class="owner-panel mb-4">
+    <h5 class="mb-3">Search & Filter</h5>
+
+    <div class="row g-3">
+        <div class="col-md-4">
+            <label class="form-label">Search</label>
+            <input class="form-control" placeholder="Owner name or pet name" />
+        </div>
+
+        <div class="col-md-3">
+            <label class="form-label">Appointment Date</label>
+            <input type="date" class="form-control" />
+        </div>
+
+        <div class="col-md-3">
+            <label class="form-label">Status</label>
+            <select class="form-select">
+                <option>All Statuses</option>
+                <option>Scheduled</option>
+                <option>Checked In</option>
+                <option>Completed</option>
+                <option>Cancelled</option>
+            </select>
+        </div>
+
+        <div class="col-md-2 d-flex align-items-end">
+            <button class="btn btn-primary w-100">Search</button>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h5>Appointments List</h5>
+        <span class="text-muted">Sample records</span>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Date & Time</th>
+                    <th>Owner</th>
+                    <th>Pet</th>
+                    <th>Veterinarian</th>
+                    <th>Service</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>#1001</td>
+                    <td>Dec 12, 09:00 AM</td>
+                    <td>Ahmed Hassan</td>
+                    <td>Max</td>
+                    <td>Dr. Sara</td>
+                    <td>General Checkup</td>
+                    <td><span class="badge bg-secondary">Scheduled</span></td>
+                </tr>
+
+                <tr>
+                    <td>#1002</td>
+                    <td>Dec 12, 10:00 AM</td>
+                    <td>Mariam Ali</td>
+                    <td>Luna</td>
+                    <td>Dr. Omar</td>
+                    <td>Vaccination</td>
+                    <td><span class="badge bg-success">Checked In</span></td>
+                </tr>
+
+                <tr>
+                    <td>#1003</td>
+                    <td>Dec 12, 11:30 AM</td>
+                    <td>Karim Adel</td>
+                    <td>Rocky</td>
+                    <td>Dr. Sara</td>
+                    <td>Follow-up</td>
+                    <td><span class="badge bg-warning text-dark">Waiting</span></td>
+                </tr>
+
+                <tr>
+                    <td>#1004</td>
+                    <td>Dec 12, 01:00 PM</td>
+                    <td>Nour Samir</td>
+                    <td>Bella</td>
+                    <td>Dr. Omar</td>
+                    <td>General Checkup</td>
+                    <td><span class="badge bg-danger">Cancelled</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

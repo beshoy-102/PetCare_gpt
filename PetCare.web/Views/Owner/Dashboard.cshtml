@@ -1,0 +1,93 @@
+﻿@{
+    Layout = "_OwnerLayout";
+    ViewData["Title"] = "Owner Dashboard";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">OWNER PORTAL</span>
+        <h1>Dashboard</h1>
+        <p>Welcome back! Here's an overview of your pet care activities.</p>
+    </div>
+
+    <a class="btn btn-primary" asp-action="BookAppointment">
+        + Book Appointment
+    </a>
+</div>
+
+<div class="row g-3 mb-4">
+
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <span>🐾</span>
+            <p>My Pets</p>
+            <h2>2</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <span>📅</span>
+            <p>Upcoming Appointments</p>
+            <h2>1</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="owner-stat-card">
+            <span>💉</span>
+            <p>Vaccination Records</p>
+            <h2>4</h2>
+        </div>
+    </div>
+
+</div>
+
+<div class="row g-4">
+
+    <div class="col-lg-7">
+        <div class="owner-panel">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4>My Pets</h4>
+                <a asp-action="MyPets">View All</a>
+            </div>
+
+            <div class="pet-list-item">
+                <div class="pet-avatar">🐶</div>
+                <div>
+                    <strong>Max</strong>
+                    <p>Dog · Golden Retriever</p>
+                </div>
+                <a class="ms-auto" asp-action="PetDetails">Details</a>
+            </div>
+
+            <div class="pet-list-item">
+                <div class="pet-avatar">🐱</div>
+                <div>
+                    <strong>Luna</strong>
+                    <p>Cat · Persian</p>
+                </div>
+                <a class="ms-auto" asp-action="PetDetails">Details</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="owner-panel">
+            <h4>Next Appointment</h4>
+            <div class="appointment-highlight">
+                <span>📅</span>
+                <h5>Max - General Checkup</h5>
+                <p>20 December 2026</p>
+                <p>10:00 AM</p>
+                <span class="status-badge status-pending">Pending</span>
+            </div>
+
+            <a class="btn btn-outline-primary w-100 mt-3"
+               asp-action="MyAppointments">
+                View Appointments
+            </a>
+        </div>
+    </div>
+
+</div>

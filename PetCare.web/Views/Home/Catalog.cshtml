@@ -1,0 +1,88 @@
+﻿@{
+    ViewData["Title"] = "Clinic Catalog";
+}
+
+<section class="inner-hero">
+    <div class="container text-center">
+        <span class="section-label">CLINIC CATALOG</span>
+        <h1>Medications & Vaccines</h1>
+        <p>Explore the medical products available in our clinic.</p>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+
+        <ul class="nav nav-pills catalog-tabs mb-4" id="catalogTabs">
+            <li class="nav-item">
+                <button class="nav-link active"
+                        data-bs-toggle="pill"
+                        data-bs-target="#medications"
+                        type="button">
+                    Medications
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="pill"
+                        data-bs-target="#vaccines"
+                        type="button">
+                    Vaccines
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content">
+
+            <div class="tab-pane fade show active" id="medications">
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="catalog-card">
+                            <div class="catalog-icon">💊</div>
+                            <h4>Medication</h4>
+                            <p>Medicines prescribed according to veterinary needs.</p>
+                            <span class="catalog-status">Clinic Catalog</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="catalog-card">
+                            <div class="catalog-icon">🧴</div>
+                            <h4>Pet Care Products</h4>
+                            <p>Products used to support routine pet care.</p>
+                            <span class="catalog-status">Clinic Catalog</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="vaccines">
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="catalog-card">
+                            <div class="catalog-icon">💉</div>
+                            <h4>Vaccination</h4>
+                            <p>Vaccines administered according to veterinary plans.</p>
+                            <span class="catalog-status">Clinic Catalog</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="catalog-card">
+                            <div class="catalog-icon">🐾</div>
+                            <h4>Vaccination Records</h4>
+                            <p>Organized records of pet vaccination information.</p>
+                            <span class="catalog-status">Clinic Catalog</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

@@ -1,0 +1,93 @@
+﻿@{
+    Layout = "_OwnerLayout";
+    ViewData["Title"] = "My Appointments";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">YOUR VISITS</span>
+        <h1>My Appointments</h1>
+        <p>Track your upcoming and previous clinic appointments.</p>
+    </div>
+
+    <a class="btn btn-primary" asp-action="BookAppointment">
+        + Book Appointment
+    </a>
+</div>
+
+<div class="owner-panel">
+
+    <ul class="nav nav-pills mb-4">
+        <li class="nav-item">
+            <button class="nav-link active" data-bs-toggle="pill"
+                    data-bs-target="#upcoming" type="button">
+                Upcoming
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="pill"
+                    data-bs-target="#previous" type="button">
+                Previous
+            </button>
+        </li>
+    </ul>
+
+    <div class="tab-content">
+
+        <div class="tab-pane fade show active" id="upcoming">
+            <div class="table-responsive">
+                <table class="table align-middle">
+                    <thead>
+                        <tr>
+                            <th>Pet</th>
+                            <th>Service</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Veterinarian</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Max</td>
+                            <td>General Checkup</td>
+                            <td>20 Dec 2026</td>
+                            <td>10:00 AM</td>
+                            <td>Dr. Sample</td>
+                            <td><span class="status-badge status-pending">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="previous">
+            <div class="table-responsive">
+                <table class="table align-middle">
+                    <thead>
+                        <tr>
+                            <th>Pet</th>
+                            <th>Service</th>
+                            <th>Date</th>
+                            <th>Veterinarian</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Luna</td>
+                            <td>General Checkup</td>
+                            <td>10 Nov 2026</td>
+                            <td>Dr. Sample</td>
+                            <td><span class="status-badge status-completed">Completed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,88 @@
+﻿@{
+    Layout = "_OwnerLayout";
+    ViewData["Title"] = "Book Appointment";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">SCHEDULE A VISIT</span>
+        <h1>Book an Appointment</h1>
+        <p>Choose your pet and preferred appointment details.</p>
+    </div>
+</div>
+
+<div class="owner-panel form-panel">
+
+    <h4 class="mb-4">Appointment Information</h4>
+
+    <form>
+        <div class="row g-3">
+
+            <div class="col-md-6">
+                <label class="form-label">Select Pet</label>
+                <select class="form-select">
+                    <option value="">Choose your pet</option>
+                    <option>Max - Golden Retriever</option>
+                    <option>Luna - Persian Cat</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Appointment Type</label>
+                <select class="form-select">
+                    <option value="">Choose a service</option>
+                    <option>General Checkup</option>
+                    <option>Vaccination</option>
+                    <option>Medical Consultation</option>
+                    <option>Follow-up Visit</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Preferred Veterinarian</label>
+                <select class="form-select">
+                    <option value="">Any Available Veterinarian</option>
+                    <option>Veterinarian 1</option>
+                    <option>Veterinarian 2</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Preferred Date</label>
+                <input type="date" class="form-control" />
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Preferred Time</label>
+                <select class="form-select">
+                    <option value="">Choose a time</option>
+                    <option>09:00 AM</option>
+                    <option>10:00 AM</option>
+                    <option>11:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>02:00 PM</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Reason for Visit</label>
+                <input type="text" class="form-control"
+                       placeholder="Briefly describe the reason" />
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Additional Notes</label>
+                <textarea class="form-control" rows="4"
+                          placeholder="Any additional information..."></textarea>
+            </div>
+
+            <div class="col-12">
+                <button type="button" class="btn btn-primary">
+                    Submit Appointment Request
+                </button>
+            </div>
+
+        </div>
+    </form>
+
+</div>

@@ -1,0 +1,93 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Inventory Oversight";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <h2>Inventory Oversight</h2>
+        <p class="text-muted">Monitor inventory levels and review stock alerts.</p>
+    </div>
+    <a asp-controller="Inventory" asp-action="Dashboard" class="btn btn-outline-primary">
+        Open Inventory Portal
+    </a>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Total Items</p>
+            <h2>86</h2>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Available</p>
+            <h2>72</h2>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Low Stock</p>
+            <h2>9</h2>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="owner-stat-card">
+            <p class="text-muted">Expiry Alerts</p>
+            <h2>5</h2>
+        </div>
+    </div>
+</div>
+
+<div class="owner-panel">
+    <h5 class="mb-3">Inventory Overview</h5>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Quantity</th>
+                    <th>Minimum Level</th>
+                    <th>Expiry Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Amoxicillin</td>
+                    <td>Medication</td>
+                    <td>120</td>
+                    <td>20</td>
+                    <td>Aug 2027</td>
+                    <td><span class="badge bg-success">Available</span></td>
+                </tr>
+                <tr>
+                    <td>Rabies Vaccine</td>
+                    <td>Vaccine</td>
+                    <td>8</td>
+                    <td>15</td>
+                    <td>Mar 2027</td>
+                    <td><span class="badge bg-warning text-dark">Low Stock</span></td>
+                </tr>
+                <tr>
+                    <td>DHPP Vaccine</td>
+                    <td>Vaccine</td>
+                    <td>4</td>
+                    <td>10</td>
+                    <td>Feb 2027</td>
+                    <td><span class="badge bg-danger">Critical</span></td>
+                </tr>
+                <tr>
+                    <td>Vitamin B Complex</td>
+                    <td>Medication</td>
+                    <td>65</td>
+                    <td>15</td>
+                    <td>May 2027</td>
+                    <td><span class="badge bg-success">Available</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

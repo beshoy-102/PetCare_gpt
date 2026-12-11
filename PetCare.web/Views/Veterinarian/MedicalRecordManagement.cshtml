@@ -1,0 +1,104 @@
+﻿@{
+    Layout = "_VeterinarianLayout";
+    ViewData["Title"] = "Medical Record Management";
+}
+
+<div class="owner-page-heading">
+    <div>
+        <span class="section-label">CLINICAL DOCUMENTATION</span>
+        <h1>Medical Record Management</h1>
+        <p>Review and document patient medical records.</p>
+    </div>
+</div>
+
+<div class="owner-panel form-panel">
+    <h4 class="mb-4">Create Medical Record</h4>
+
+    <form>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">Select Pet</label>
+                <select class="form-select">
+                    <option>Choose Pet</option>
+                    <option>Max - PET-001</option>
+                    <option>Luna - PET-002</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Appointment</label>
+                <select class="form-select">
+                    <option>Select Appointment</option>
+                    <option>APT-101</option>
+                    <option>APT-102</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Examination Date</label>
+                <input type="date" class="form-control" />
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Diagnosis</label>
+                <input type="text" class="form-control"
+                       placeholder="Enter diagnosis" />
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Symptoms & Findings</label>
+                <textarea class="form-control" rows="3"></textarea>
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Treatment Plan</label>
+                <textarea class="form-control" rows="3"></textarea>
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Veterinarian Notes</label>
+                <textarea class="form-control" rows="2"></textarea>
+            </div>
+
+            <div class="col-12">
+                <button type="button" class="btn btn-primary">
+                    Save Medical Record
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="owner-panel">
+    <h4 class="mb-3">Recent Medical Records</h4>
+
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>Record ID</th>
+                    <th>Pet</th>
+                    <th>Date</th>
+                    <th>Diagnosis</th>
+                    <th>Veterinarian</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>MR-001</td>
+                    <td>Max</td>
+                    <td>10 Nov 2026</td>
+                    <td>Sample Examination</td>
+                    <td>Dr. Sample</td>
+                </tr>
+                <tr>
+                    <td>MR-002</td>
+                    <td>Luna</td>
+                    <td>12 Nov 2026</td>
+                    <td>Sample Consultation</td>
+                    <td>Dr. Sample</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

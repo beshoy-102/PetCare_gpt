@@ -1,0 +1,60 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - PetCare Veterinarian</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<body class="owner-body">
+
+    <header class="owner-topbar">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <a class="owner-logo" asp-controller="Home" asp-action="Index">
+                PetCare
+            </a>
+
+            <div class="d-flex align-items-center gap-3">
+                <span class="owner-welcome">Veterinarian Portal</span>
+                <a class="btn btn-outline-primary btn-sm"
+                   asp-controller="Home" asp-action="Index">
+                    Public Website
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="owner-shell">
+
+        <aside class="owner-sidebar">
+            <div class="sidebar-heading">VETERINARIAN PORTAL</div>
+
+            <a asp-action="Dashboard">Dashboard</a>
+            <a asp-action="MyAppointments">My Appointments</a>
+            <a asp-action="PetMedicalProfile">Pet Medical Profiles</a>
+            <a asp-action="MedicalRecordManagement">Medical Records</a>
+            <a asp-action="TreatmentsPrescriptions">Treatments & Prescriptions</a>
+            <a asp-action="VaccinationManagement">Vaccination Management</a>
+            <a asp-action="MedicineAvailability">Medicine Availability</a>
+            <a asp-action="MySchedule">My Schedule</a>
+
+            <div class="sidebar-bottom">
+                <a asp-controller="Home" asp-action="Login">Logout</a>
+            </div>
+        </aside>
+
+        <main class="owner-main">
+            @RenderBody()
+        </main>
+
+    </div>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>
